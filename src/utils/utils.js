@@ -1,0 +1,1 @@
+export const API_NAME = "https://dummyjson.com/posts";
